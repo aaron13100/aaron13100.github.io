@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://aaron13100.github.io/Showcellar/sitemap.xml
